@@ -1,0 +1,7 @@
+services:
+  isaac-lab-base:
+    volumes:
+      - ../../src:/workspace/src
+      - ../../logs:/workspace/logs
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
